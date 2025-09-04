@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Spesial Buat Cewe Aku💖</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #ffdee9;
+      background: linear-gradient(to right, #ffdee9, #b5fffc);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* Animasi Fade */
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 50px 20px;
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h1, h2 {
+      color: #ff2e63;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 25px;
+      border-radius: 25px;
+      background: #ff2e63;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e6004c;
+      transform: scale(1.05);
+    }
+
+    /* Form */
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 30px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    input, textarea {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    button.submit {
+      padding: 12px;
+      border-radius: 25px;
+      border: none;
+      background: #ff2e63;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button.submit:hover {
+      background: #e6004c;
+    }
+
+    /* Galeri */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Efek Love Jatuh */
+    .heart {
+      position: fixed;
+      top: -10px;
+      color: #ff2e63;
+      font-size: 24px;
+      animation: fall 6s linear infinite;
+      z-index: 999;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); }
+      100% { transform: translateY(100vh) rotate(360deg); }
+    }
+
+    /* Musik */
+    audio {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Halaman Pembuka -->
+  <section id="intro">
+    <h1>💖 Hai Igaa Sayangg 💖</h1>
+    <p>Website ini aku buat khusus buat kamu. Scroll terus ya, ada banyak hal spesial di sini 😘😘😘😘😘</p>
+    <a href="#pertanyaan" class="btn">Mulai Jelajahi ✨</a>
+  </section>
+
+  <!-- Pertanyaan Cinta -->
+  <section id="pertanyaan">
+    <h2>Pertanyaan Cinta 💕</h2>
+    <form>
+      <textarea placeholder="Kenapa kamu suka sama aku?"></textarea>
+      <textarea placeholder="Seberapa sayang kamu sama aku?"></textarea>
+      <textarea placeholder="Kenapa kamu milih aku?"></textarea>
+      <button type="button" class="submit">Kirim Jawaban 💌</button>
+    </form>
+  </section>
+
+  <!-- Kesukaan -->
+  <section id="kesukaan">
+    <h2>Kesukaan Kamu 🍫</h2>
+    <form>
+      <input type="text" placeholder="Makanan favorit kamu apa?">
+      <input type="text" placeholder="Minuman favorit kamu apa?">
+      <input type="text" placeholder="Lagu favorit kamu apa?">
+      <button type="button" class="submit">Simpan ✨</button>
+    </form>
+  </section>
+
+  <!-- Kenangan Kita -->
+  <section id="kenangan">
+    <h2>Kenangan Kita 📸</h2>
+    <div class="gallery">
+      <img src="foto1.jpg" alt="Kita">
+      <img src="foto2.jpg" alt="Kita">
+      <img src="foto3.jpg" alt="Kita">
+      <img src="foto4.jpg" alt="Kita">
+    </div>
+  </section>
+
+  <!-- Harapan -->
+  <section id="harapan">
+    <h2>Harapan Kamu Buat Hubungan Kita ✨</h2>
+    <form>
+      <textarea placeholder="Coba tulis harapan kamu buat kita di masa depan..."></textarea>
+      <button type="button" class="submit">Kirim 🌸</button>
+    </form>
+  </section>
+
+  <!-- Quiz Lucu -->
+  <section id="quiz">
+    <h2>Quiz Lucu 🤭</h2>
+    <p>Siapa orang paling spesial buat kamu?</p>
+    <button class="btn">👉 Aku</button>
+    <button class="btn">Orang Lain ❌</button>
+  </section>
+
+  <!-- Penutup -->
+  <section id="penutup">
+    <h2>Aku Sayang Kamu 💖</h2>
+    <p>Semoga kita selalu bareng selamanya, apapun keadaannya. Kamu bagian terindah dalam hidupku sayangg 💕</p>
+    <audio controls autoplay loop>
+      <source src="musik.mp3" type="audio/mp3">
+      Browser kamu tidak mendukung audio 😔
+    </audio>
+  </section>
+
+  <script>
+    // Efek love jatuh
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.className = "heart";
+      heart.innerText = "💗";
+      heart.style.left = Math.random() * window.innerWidth + "px";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 500);
+
+    // Quiz lucu
+    const quizButtons = document.querySelectorAll("#quiz .btn");
+    quizButtons[0].addEventListener("click", () => alert("Yeyy bener, aku paling spesial 😍"));
+    quizButtons[1].addEventListener("click", () => alert("Salah! Jawabannya cuma AKU 🤭"));
+  </script>
+</body>
+</html>
